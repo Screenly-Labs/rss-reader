@@ -83,7 +83,7 @@ describe('Routing', () => {
       feedTitle: 'NYT',
       v: 'testver'
     }).toString()
-    expect(body).not.toContain('sentry-cdn.com')
+    expect(body).not.toContain('js-sdk-loader')
     expect(body).not.toContain('googletagmanager.com')
   })
 
