@@ -19,7 +19,7 @@ interface LayoutProps {
 // GA is on, main.ts tags every event with the feed `source`.
 const sentryScript = (id?: string) =>
   id
-    ? html`<script src="https://js.sentry-cdn.com/${id}.min.js" crossorigin="anonymous"></script>`
+    ? html`<script src="https://sentry.srly.io/js-sdk-loader/${id}.min.js" crossorigin="anonymous"></script>`
     : ''
 
 // The `source`/`source_title` on the config call ride along on GA4's automatic
