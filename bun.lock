@@ -5,6 +5,7 @@
     "": {
       "name": "screenly-rss-reader",
       "dependencies": {
+        "@hono/cloudflare-workers": "^1.0.1",
         "@screenly-labs/signage-kit": "github:Screenly-Labs/signage-kit#2026.10.0",
         "hono": "^5.0.1",
         "qrcode-generator": "^2.0.4",
@@ -130,6 +131,8 @@
     "@fontsource-variable/newsreader": ["@fontsource-variable/newsreader@5.3.0", "", {}, "sha512-rrzYi43qMpbzwuFtf9OkWH8sxAPVPcQQQEwXpPtwaKYeJ8yVg5aLs5kawmo1f2Q1t1M38TLmEKCkGVDsYwgdFw=="],
 
     "@fontsource/space-mono": ["@fontsource/space-mono@5.3.0", "", {}, "sha512-FrpBMOVWn3PRdRHlrZWC55X3kZG/2BTH7SM5ZyS/bky3iKya2BturI5lk+t0RoDQL2JyHzURsVq/EisCsxpI5A=="],
+
+    "@hono/cloudflare-workers": ["@hono/cloudflare-workers@1.0.1", "", { "peerDependencies": { "hono": ">=4.13.9 || ^5.0.0-0" } }, "sha512-mKhDaW1N6F0WEMMsQh2v6HKyeNtNkK1wzjiW2yKF53HGf5nCElLWsPYFWGQJYLS1mugSfY7VsFsLKOTANkR6xQ=="],
 
     "@img/colour": ["@img/colour@1.1.0", "", {}, "sha512-Td76q7j57o/tLVdgS746cYARfSyxk8iEfRxewL9h4OMzYhbW4TAcppl0mT4eyqXddh6L/jwoM75mo7ixa/pCeQ=="],
 

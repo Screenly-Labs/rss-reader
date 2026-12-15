@@ -150,7 +150,7 @@ public.
   (`Bun.build({ external: [] })`). The served bundle `main.js` is gitignored.
 - `build.ts` minifies CSS **in place**, don't commit minified CSS.
 - Tests stub the Cloudflare-only `__STATIC_CONTENT_MANIFEST` and
-  `hono/cloudflare-workers`, and stub the Cache API (see `src/index.test.ts`).
+  `@hono/cloudflare-workers`, and stub the Cache API (see `src/index.test.ts`).
 - Analytics: GA4 is on in **production only** (`gaIds.production` in
   `constants.ts`; `stage` is empty so stage traffic never pollutes the property).
   The feed rides along on the GA4 automatic `page_view` (the `source` /

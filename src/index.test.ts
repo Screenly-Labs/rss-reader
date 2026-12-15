@@ -6,7 +6,7 @@ import { DEFAULT_FEED_ID, FEEDS } from './feeds'
 // The Cloudflare static-assets middleware and its build-time manifest only
 // exist in the Workers runtime; stub both before importing the app.
 mock.module('__STATIC_CONTENT_MANIFEST', () => ({ default: '{}' }))
-mock.module('hono/cloudflare-workers', () => ({
+mock.module('@hono/cloudflare-workers', () => ({
   serveStatic: () => async (_c: unknown, next: () => Promise<void>) => next()
 }))
 
